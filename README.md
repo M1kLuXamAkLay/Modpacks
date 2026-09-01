@@ -20,10 +20,10 @@
 
 | Сборка | Размер | Статус |
 |--------|--------|--------|
-| 🔥 [BossRush 1.20.1 Forge](https://github.com/M1kLuXamAkLay/Modpacks/releases/download/v1.0) | 982 MB | ✅ |
-| ⚙️ [Industrial 1.18.2 Forge](https://github.com/M1kLuXamAkLay/Modpacks/releases/download/v1.0) | 224 MB | ✅ |
-| ⚙️ [Industrial 1.20.1 Fabric](https://github.com/M1kLuXamAkLay/Modpacks/releases/download/v1.0) | 157 MB | ✅ |
-| 🌍 [Vanilla 26.1.2 Fabric](https://github.com/M1kLuXamAkLay/Modpacks/releases/download/v1.0) | 64 MB | ✅ |
+| 🔥 [BossRush 1.20.1 Forge](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/v1.0) | 982 MB | ✅ |
+| ⚙️ [Industrial 1.18.2 Forge](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/v1.0) | 224 MB | ✅ |
+| ⚙️ [Industrial 1.20.1 Fabric](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/v1.0) | 157 MB | ✅ |
+| 🌍 [Vanilla 26.1.2 Fabric](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/v1.0) | 64 MB | ✅ |
 
 ---
 
@@ -169,15 +169,15 @@ unzip "BossRush_1.20.1_forge.zip"
 ## 📊 Сравнение сборок
 
 ```
-┌───────────────────────────────────────────────── ──────┐
-│                    СРАВНЕНИЕ СБОРОК                          │
+┌────────────────────────────────────────────────────────┐
+│                        СРАВНЕНИЕ СБОРОК                          │
 ├──────────────────┬──────────┬──────────┬──────────┬────┤
-│ Параметр         │ BossRush │Indus1.18 │Indus1.20 │ Vanilla  │
+│ Параметр         │ BossRush  │Indus1.18  │Indus1.20 │ Vanilla   │
 ├──────────────────┼──────────┼──────────┼──────────┼────┤
 │ Размер           │ 982 MB    │ 224 MB   │ 157 MB    │  64 MB    │
 │ Loader           │ Forge     │ Forge    │ Fabric.   │  Fabric   │
 │ Сложность        │ Высокая   │ Средняя  │ Средняя   │  Низкая   │
-│ Производительн.  │ ⭐⭐⭐    │ ⭐⭐     │ ⭐⭐⭐    │⭐⭐⭐⭐⭐│
+│ Производительн.  │ ⭐⭐⭐    │  ⭐⭐    │ ⭐⭐⭐⭐  │⭐⭐⭐⭐⭐│
 │ Для кого         │ Боёвики   │ Индустр.  │ Индустр.  │ Выжившие │
 └──────────────────┴──────────┴──────────┴──────────┴────┘
 ```
