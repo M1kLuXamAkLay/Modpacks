@@ -87,7 +87,7 @@
 
 | Работа | Результат |
 |---|---|
-| Обновление модов по хешам Modrinth | 201 файл заменён на актуальные версии для своей MC/загрузчика |
+| Обновление модов по хешам Modrinth | 197 файлов заменено на актуальные версии для своей MC/загрузчика |
 | Моды, которых не было в индексе | 10 обновлены по совпадению названий (Jade, libIPN, TerraBlender, Lionfish API и др.) |
 | Моды оптимизации | +15 клиентских модов: Krypton, BadOptimizations, MoreCulling, Canary, Dynamic FPS, ModernFix, FerriteCore, EntityCulling, ImmediatelyFast, Lithium |
 | Зависимости | +6 библиотек: MezzConfig, Moog's Structure Lib, Ranged Weapon API, Unfixed Seeds |
