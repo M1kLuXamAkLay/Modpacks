@@ -73,6 +73,17 @@
 
 ---
 
+## ⬇️ Релизы
+
+Готовые архивы (`.rar`: mods + config + resourcepacks) — в разделе [Releases](https://github.com/M1kLuXamAkLay/Modpacks/releases):
+
+| Сборка | Тег релиза | Архив |
+|---|---|---|
+| 🔥 BossRush 1.20.1 | `bossrush-1.20.1-2026.12.05` | [BossRush-1.20.1-forge.rar](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/bossrush-1.20.1-2026.12.05) |
+| ⚙️ Industrial 1.18.2 | `industrial-1.18.2-2026.12.05` | [Industrial-1.18.2-fabric.rar](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/industrial-1.18.2-2026.12.05) |
+| 🏭 Industrial 1.20.1 | `industrial-1.20.1-2026.12.05` | [Industrial-1.20.1-fabric.rar](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/industrial-1.20.1-2026.12.05) |
+| 🌿 Vanilla+ 26.1.2 | `vanilla-26.1.2-2026.12.05` | [Vanilla-26.1.2-fabric.rar](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/vanilla-26.1.2-2026.12.05) |
+
 ## 🚀 Установка
 
 1. Создайте инстанс в Prism Launcher / MultiMC / ATLauncher с нужной версией Minecraft и загрузчиком из таблицы.
