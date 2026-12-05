@@ -1,0 +1,380 @@
+{
+    "net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": -5,
+                "top": -6
+            },
+            "SETTINGS": {
+                "horizontalOffset": 8,
+                "top": -21
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.CraftingScreen": {
+        "buttonHints": {
+            "CONTINUOUS_CRAFTING": {
+                "horizontalOffset": -1
+            },
+            "SHOW_EDITOR": {
+                "horizontalOffset": 314,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 326,
+                "top": -18
+            }
+        }
+    },
+    "ttv.migami.jeg.client.screen.GunmetalWorkbenchScreen": {
+        "buttonHints": {
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": 32,
+                "bottom": 79
+            },
+            "SORT": {
+                "horizontalOffset": 32,
+                "top": 33
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": 32,
+                "top": 33
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": 32,
+                "top": 33
+            },
+            "SETTINGS": {
+                "horizontalOffset": 362,
+                "top": -18
+            },
+            "SHOW_EDITOR": {
+                "horizontalOffset": 350,
+                "top": -3
+            },
+            "MOVE_TO_PLAYER": {
+                "horizontalOffset": 20,
+                "top": 33
+            }
+        }
+    },
+    "ttv.migami.jeg.client.screen.GunniteWorkbenchScreen": {
+        "buttonHints": {
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": 31,
+                "bottom": 80
+            },
+            "MOVE_TO_PLAYER": {
+                "horizontalOffset": 19,
+                "top": 32
+            },
+            "SORT": {
+                "horizontalOffset": 31,
+                "top": 32
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": 31,
+                "top": 32
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": 31,
+                "top": 32
+            },
+            "SHOW_EDITOR": {
+                "horizontalOffset": 350,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 362,
+                "top": -18
+            }
+        }
+    },
+    "ttv.migami.jeg.client.screen.ScrapWorkbenchScreen": {
+        "buttonHints": {
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": 32,
+                "bottom": 79
+            },
+            "MOVE_TO_PLAYER": {
+                "horizontalOffset": 20,
+                "top": 33
+            },
+            "SORT": {
+                "horizontalOffset": 32,
+                "top": 33
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": 32,
+                "top": 33
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": 32,
+                "top": 33
+            },
+            "SHOW_EDITOR": {
+                "horizontalOffset": 350,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 362,
+                "top": -18
+            }
+        }
+    },
+    "twilightforest.client.UncraftingScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 314,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 326,
+                "top": -18
+            }
+        }
+    },
+    "io.redspace.ironsspellbooks.gui.arcane_anvil.ArcaneAnvilScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 314,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 326,
+                "top": -18
+            }
+        }
+    },
+    "com.github.L_Ender.cataclysm.client.gui.GUIWeponfusion": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 314,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 326,
+                "top": -18
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.AnvilScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 314,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 326,
+                "top": -18
+            }
+        }
+    },
+    "io.redspace.ironsspellbooks.gui.inscription_table.InscriptionTableScreen": {
+        "buttonHints": {
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": 88,
+                "bottom": 68
+            },
+            "MOVE_TO_PLAYER": {
+                "horizontalOffset": 76,
+                "top": -2
+            },
+            "SORT": {
+                "horizontalOffset": 40,
+                "top": 10
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": 76,
+                "top": -2
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": 100,
+                "top": -2
+            },
+            "SHOW_EDITOR": {
+                "horizontalOffset": 350,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 362,
+                "top": -18
+            }
+        }
+    },
+    "ttv.migami.jeg.client.screen.BlueprintWorkbenchScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 350,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 362,
+                "top": -18
+            },
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": 20,
+                "bottom": 52
+            },
+            "MOVE_TO_PLAYER": {
+                "horizontalOffset": 8,
+                "top": 32
+            },
+            "SORT": {
+                "horizontalOffset": 20,
+                "top": 32
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": 20,
+                "top": 32
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": 20,
+                "top": 32
+            }
+        }
+    },
+    "ttv.migami.jeg.client.screen.SchematicStationScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 313,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 325,
+                "top": -18
+            },
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": 18
+            },
+            "MOVE_TO_PLAYER": {
+                "horizontalOffset": 5,
+                "top": 66
+            },
+            "SORT": {
+                "horizontalOffset": -18,
+                "top": 10
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": -6,
+                "top": 53
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": -7,
+                "top": 53
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.EnchantmentScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 314,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 326,
+                "top": -18
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.SmithingScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 314,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 326,
+                "top": -18
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.CartographyTableScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 314,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 326,
+                "top": -18
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.ContainerScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 254,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 266,
+                "top": -18
+            }
+        }
+    },
+    "ttv.migami.jeg.client.screen.AttachmentScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 313,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 325,
+                "top": -18
+            },
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": 12,
+                "bottom": -1
+            },
+            "MOVE_TO_PLAYER": {
+                "horizontalOffset": 23,
+                "top": 85
+            },
+            "SORT": {
+                "horizontalOffset": -2,
+                "top": 85
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": 21,
+                "top": 85
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": 44,
+                "top": 85
+            }
+        }
+    },
+    "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackSettingsScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": -7,
+                "top": -7
+            },
+            "SETTINGS": {
+                "horizontalOffset": 6,
+                "top": -22
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.MerchantScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 100,
+                "top": -3
+            },
+            "SETTINGS": {
+                "horizontalOffset": 88,
+                "top": -18
+            },
+            "VILLAGER_DO_GLOBAL_TRADES": {
+                "horizontalOffset": 12,
+                "top": 62
+            },
+            "VILLAGER_DO_LOCAL_TRADES": {
+                "horizontalOffset": 46,
+                "top": 50
+            }
+        }
+    }
+}

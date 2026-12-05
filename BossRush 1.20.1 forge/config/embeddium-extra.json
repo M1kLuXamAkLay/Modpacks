@@ -1,0 +1,10 @@
+{
+  "chunk_renderer": {
+    "always_defer_chunk_updates": false,
+    "always_tesselate_blocks": false,
+    "use_block_face_culling": true
+  },
+  "particles": {
+    "limit": 8000
+  }
+}

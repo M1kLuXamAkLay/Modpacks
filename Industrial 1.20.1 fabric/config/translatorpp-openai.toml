@@ -1,0 +1,3 @@
+openaiApiKey = ""
+openaiBaseUrl = "OpenAI"
+openaiCustomBaseUrl = "https://custom.api.url/"

@@ -1,0 +1,144 @@
+{
+	"gender": 0,
+	"bust_size": 0.8,
+	"hurt_sounds": true,
+	"voice_pitch": 1.0,
+	"breasts_xOffset": 0.0,
+	"breasts_yOffset": -0.3,
+	"breasts_zOffset": 0.0,
+	"breasts_uniboob": false,
+	"breasts_cleavage": 0.08,
+	"breast_physics": true,
+	"show_in_armor": false,
+	"bounce_multiplier": 0.20034246,
+	"floppy_multiplier": 0.59674656,
+	"holiday_themes": true,
+	"leftBreastUVLayout": {
+		"east": {
+			"x1": 24,
+			"y1": 21,
+			"x2": 27,
+			"y2": 26
+		},
+		"west": {
+			"x1": 16,
+			"y1": 21,
+			"x2": 20,
+			"y2": 26
+		},
+		"down": {
+			"x1": 20,
+			"y1": 17,
+			"x2": 24,
+			"y2": 21
+		},
+		"up": {
+			"x1": 20,
+			"y1": 25,
+			"x2": 24,
+			"y2": 27
+		},
+		"north": {
+			"x1": 20,
+			"y1": 21,
+			"x2": 24,
+			"y2": 26
+		}
+	},
+	"rightBreastUVLayout": {
+		"east": {
+			"x1": 28,
+			"y1": 21,
+			"x2": 32,
+			"y2": 26
+		},
+		"west": {
+			"x1": 21,
+			"y1": 21,
+			"x2": 24,
+			"y2": 26
+		},
+		"down": {
+			"x1": 24,
+			"y1": 17,
+			"x2": 28,
+			"y2": 21
+		},
+		"up": {
+			"x1": 24,
+			"y1": 25,
+			"x2": 28,
+			"y2": 27
+		},
+		"north": {
+			"x1": 24,
+			"y1": 21,
+			"x2": 28,
+			"y2": 26
+		}
+	},
+	"leftBreastOverlayUVLayout": {
+		"east": {
+			"x1": 0,
+			"y1": 0,
+			"x2": 0,
+			"y2": 0
+		},
+		"west": {
+			"x1": 17,
+			"y1": 37,
+			"x2": 20,
+			"y2": 42
+		},
+		"down": {
+			"x1": 20,
+			"y1": 34,
+			"x2": 24,
+			"y2": 37
+		},
+		"up": {
+			"x1": 20,
+			"y1": 42,
+			"x2": 24,
+			"y2": 45
+		},
+		"north": {
+			"x1": 20,
+			"y1": 37,
+			"x2": 24,
+			"y2": 42
+		}
+	},
+	"rightBreastOverlayUVLayout": {
+		"east": {
+			"x1": 28,
+			"y1": 37,
+			"x2": 31,
+			"y2": 42
+		},
+		"west": {
+			"x1": 0,
+			"y1": 0,
+			"x2": 0,
+			"y2": 0
+		},
+		"down": {
+			"x1": 24,
+			"y1": 34,
+			"x2": 28,
+			"y2": 37
+		},
+		"up": {
+			"x1": 24,
+			"y1": 42,
+			"x2": 28,
+			"y2": 45
+		},
+		"north": {
+			"x1": 24,
+			"y1": 37,
+			"x2": 28,
+			"y2": 42
+		}
+	}
+}

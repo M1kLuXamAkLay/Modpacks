@@ -1,0 +1,158 @@
+{
+    "net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 371,
+                "top": 1
+            },
+            "SETTINGS": {
+                "horizontalOffset": 359,
+                "top": -14
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.AnvilScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 373,
+                "top": 1
+            },
+            "SETTINGS": {
+                "horizontalOffset": 360,
+                "top": -14
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.BeaconScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 387,
+                "top": 1
+            },
+            "SETTINGS": {
+                "horizontalOffset": 376,
+                "top": -14
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.ContainerScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 373,
+                "top": 1
+            },
+            "SETTINGS": {
+                "horizontalOffset": 360,
+                "top": -14
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.HopperScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 373,
+                "top": 1
+            },
+            "SETTINGS": {
+                "horizontalOffset": 360,
+                "top": -14
+            },
+            "MOVE_TO_CONTAINER": {
+                "bottom": -1
+            },
+            "SORT": {
+                "bottom": -1
+            },
+            "SORT_COLUMNS": {
+                "bottom": -1
+            },
+            "SORT_ROWS": {
+                "bottom": -1
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.SmithingScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 373,
+                "top": 1
+            },
+            "SETTINGS": {
+                "horizontalOffset": 360,
+                "top": -14
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.FurnaceScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 373,
+                "top": 1
+            },
+            "SETTINGS": {
+                "horizontalOffset": 360,
+                "top": -14
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.CrafterScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 373,
+                "top": 1
+            },
+            "SETTINGS": {
+                "horizontalOffset": 360,
+                "top": -14
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.BlastFurnaceScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 373,
+                "top": 1
+            },
+            "SETTINGS": {
+                "horizontalOffset": 360,
+                "top": -14
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.LoomScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 373,
+                "top": 1
+            },
+            "SETTINGS": {
+                "horizontalOffset": 360,
+                "top": -14
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.GrindstoneScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 373,
+                "top": 1
+            },
+            "SETTINGS": {
+                "horizontalOffset": 360,
+                "top": -14
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.SmokerScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 373,
+                "top": 1
+            },
+            "SETTINGS": {
+                "horizontalOffset": 360,
+                "top": -14
+            }
+        }
+    }
+}

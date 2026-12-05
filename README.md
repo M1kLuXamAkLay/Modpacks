@@ -1,261 +1,157 @@
 # 🎮 Minecraft Modpacks
 
-> Готовые сборки модов для Minecraft с конфигурациями
+> Четыре готовые сборки модов — с обновлёнными модами, чистыми конфигами и единым видом миникарты.
+
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.18.2%20%7C%201.20.1%20%7C%2026.1.2-3C8527?style=flat-square&logo=minecraft&logoColor=white)](#-сборки)
+[![Loaders](https://img.shields.io/badge/Loaders-Fabric%20%7C%20Forge-4B5563?style=flat-square)](#-сборки)
+[![Mods](https://img.shields.io/badge/Моды-Modrinth-1BD96A?style=flat-square&logo=modrinth&logoColor=white)](https://modrinth.com)
+[![Updated](https://img.shields.io/badge/Обновлено-05.12.2026-0EA5E9?style=flat-square)](#-что-обновлено)
 
 ---
 
-## 📋 Содержание
+## 📖 О репозитории
 
-- [📥 Скачать](#-скачать)
-- [📦 Доступные сборки](#-доступные-сборки)
-- [📚 Установка](#-установка)
-- [⚙️ Требования](#-требования)
-- [🆘 Помощь](#-помощь)
+Здесь лежат четыре игровые сборки: папки `mods` и `config`, готовые к переносу в инстанс лаунчера.
+Сами jar-файлы в git не хранятся (они тяжёлые) — полный архив с модами лежит в бэкапе на диске `E:`.
 
----
-
-## 📥 Скачать
-
-Все сборки доступны в [**Releases v1.0**](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/v1.0)
-
-| Сборка | Размер | Статус |
-|--------|--------|--------|
-| 🔥 [BossRush 1.20.1 Forge](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/v1.0) | 982 MB | ✅ |
-| ⚙️ [Industrial 1.18.2 Forge](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/v1.0) | 224 MB | ✅ |
-| ⚙️ [Industrial 1.20.1 Fabric](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/v1.0) | 157 MB | ✅ |
-| 🌍 [Vanilla 26.1.2 Fabric](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/v1.0) | 64 MB | ✅ |
+Обновление **05.12.2026**: моды подтянуты до последних версий с [Modrinth](https://modrinth.com), добавлены клиентские моды оптимизации, конфиги очищены от осиротевших файлов, миникарта приведена к одному виду.
 
 ---
 
-## 📦 Доступные сборки
+## 📦 Сборки
 
-### 🔥 BossRush 1.20.1 (Forge)
+| Сборка | Minecraft | Загрузчик | Модов | Размер | Настроение |
+|---|---|---|---|---|---|
+| 🔥 **BossRush** | 1.20.1 | Forge | 164 | ~1.08 ГБ | Боссы, оружие, сложные сражения |
+| ⚙️ **Industrial** | 1.18.2 | Fabric | 87 | ~148 МБ | Create, автоматизация, техника |
+| 🏭 **Industrial** | 1.20.1 | Fabric | 129 | ~206 МБ | Create 6, заводы, логистика |
+| 🌿 **Vanilla+** | 26.1.2 | Fabric | 81 | ~83 МБ | Ваниль с удобствами и оптимизацией |
 
-| Параметр | Значение |
-|----------|----------|
-| **Версия** | 1.20.1 |
-| **Загрузчик** | Forge |
-| **Размер** | 982 MB |
-| **Обновлено** | 12/08/2026 |
+<details>
+<summary><b>🔥 BossRush 1.20.1 (Forge)</b> — развернуть</summary>
 
-**Описание:**
-Сборка для любителей боевого контента с новыми боссами и улучшенной боевой системой.
+Боевая сборка: L_Ender's Cataclysm, Iron's Spellbooks, Mowzie's Mobs, Mutant Monsters, Twilight Forest, Wither Storm, Terramity, Legendary Monsters и другие.
 
-**Включает:**
-- 🐉 Новые боссы и враги
-- ⚔️ Улучшенный боевой механик
-- 🎯 Сложный контент
-- 📊 Система прогрессии
+- Улучшенный бой: Better Combat, Combat Roll, Projectile Damage, Ranged Weapon API
+- Боссы и подземелья: Cataclysm, DNL, YUNG's, Dungeons Arise, Moog's End Structures
+- Интерфейс: JourneyMap, JEI, WTHIT, Inventory HUD+, Shoulder Surfing
+- Оптимизация: Embeddium, Oculus, FerriteCore, ModernFix, EntityCulling, ImmediatelyFast, **Canary**, **BadOptimizations**, **Dynamic FPS**
+</details>
 
----
+<details>
+<summary><b>⚙️ Industrial 1.18.2 (Fabric)</b> — развернуть</summary>
 
-### ⚙️ Industrial 1.18.2 (Forge)
+Классическая индустриальная сборка на Create 0.5.1 с аддонами Create Crafts & Additions, Ad Astra, MineCells, структурами YUNG's и Incendium.
 
-| Параметр | Значение |
-|----------|----------|
-| **Версия** | 1.18.2 |
-| **Загрузчик** | Forge |
-| **Размер** | 224 MB |
-| **Обновлено** | 12/08/2026 |
+- Техника: Create, Create Addition, Ad Astra, Create Jetpack
+- Мир: Incendium, Mostructures, Repurposed Structures, Subterrestrial, Soaring Structures
+- Интерфейс: JourneyMap (единый конфиг), JEI, Jade, Simple HUD, Litematica
+- Оптимизация: Sodium, Lithium, **Krypton**, **ModernFix**, **EntityCulling**, **ImmediatelyFast**, **FerriteCore**, **MoreCulling**
+</details>
 
-**Описание:**
-Технологическая сборка для создания автоматизированных систем и заводов.
+<details>
+<summary><b>🏭 Industrial 1.20.1 (Fabric)</b> — развернуть</summary>
 
-**Включает:**
-- 🏭 Автоматизация и механизмы
-- ⚡ Энергетические системы
-- 🔧 Промышленные блоки
-- 📡 Логистика
+Современная заводская сборка на Create 6 с Big Cannons, New Age, Copycats, Steam 'n' Rails, Ad Astra и Sophisticated Backpacks.
 
----
+- Техника: Create 6, Create Big Cannons, Create New Age, Create Jetpack, Create Addition
+- Логистика: Sophisticated Backpacks/Core, Copycats, Slice & Dice
+- Мир: Tectonic, Moog's Voyager Structures, YUNG's, Towns & Towers
+- Интерфейс: JourneyMap (единый конфиг), JEI, Jade, EMI-подобные подсказки
+- Оптимизация: Sodium, Lithium, Iris, **Krypton**, **BadOptimizations**, **MoreCulling**
+</details>
 
-### ⚙️ Industrial 1.20.1 (Fabric)
+<details>
+<summary><b>🌿 Vanilla+ 26.1.2 (Fabric)</b> — развернуть</summary>
 
-| Параметр | Значение |
-|----------|----------|
-| **Версия** | 1.20.1 |
-| **Загрузчик** | Fabric |
-| **Размер** | 157 MB |
-| **Обновлено** | 12/08/2026 |
+Ванильная сборка «как в оригинале, но удобнее»: Frostiful, Friends & Foes, Towns & Towers, грайндинг зачарований, улучшенные деревни.
 
-**Описание:**
-Облегченная версия технической сборки с лучшей производительностью на Fabric.
-
-**Включает:**
-- 🏭 Автоматизация и фабрики
-- ⚡ Оптимизированная производительность
-- 🔧 Промышленные механизмы
-- 🌾 Сельское хозяйство
+- Контент: Friends & Foes, Frostiful, Towns & Towers, More Zombie Villagers
+- Интерфейс: JourneyMap, JEI, Jade, BetterF3, Chat Animation, Emotecraft
+- Оптимизация: Sodium, Sodium Extra, Lithium, Iris, MoreCulling, EntityCulling, ImmediatelyFast, **Krypton**, **BadOptimizations**
+</details>
 
 ---
 
-### 🌍 Vanilla 26.1.2 (Fabric)
+## 🚀 Установка
 
-| Параметр | Значение |
-|----------|----------|
-| **Версия** | 26.1.2 |
-| **Загрузчик** | Fabric |
-| **Размер** | 64 MB |
-| **Обновлено** | 12/08/2026 |
+1. Создайте инстанс в Prism Launcher / MultiMC / ATLauncher с нужной версией Minecraft и загрузчиком из таблицы.
+2. Скопируйте папки `mods` и `config` из папки сборки в корень инстанса.
+3. Запустите игру. При первом старте JourneyMap подхватит готовый конфиг миникарты.
 
-**Описание:**
-Почти ванильный Minecraft с минимальными улучшениями качества жизни.
-
-**Включает:**
-- 🎮 Почти стандартный опыт
-- 📦 QoL улучшения
-- 🎨 Улучшенная графика
-- ⚡ Минимум модов
+> Для 26.1.2 нужен Java 25 и Fabric Loader ≥ 0.17. Для 1.20.1 — Java 17. Для 1.18.2 — Java 17.
 
 ---
 
-## 📚 Установка
+## 🧹 Что обновлено
 
-### Шаг 1: Скачай сборку
+| Работа | Результат |
+|---|---|
+| Обновление модов по хешам Modrinth | 201 файл заменён на актуальные версии для своей MC/загрузчика |
+| Моды, которых не было в индексе | 10 обновлены по совпадению названий (Jade, libIPN, TerraBlender, Lionfish API и др.) |
+| Моды оптимизации | +15 клиентских модов: Krypton, BadOptimizations, MoreCulling, Canary, Dynamic FPS, ModernFix, FerriteCore, EntityCulling, ImmediatelyFast, Lithium |
+| Зависимости | +6 библиотек: MezzConfig, Moog's Structure Lib, Ranged Weapon API, Unfixed Seeds |
+| Дубликаты | убраны двойные версии PuzzlesLib и e4mc |
+| Конфиги | удалены 39 осиротевших файлов/папок и 7 пустых каталогов, кэши WorldEdit и JEI |
+| Миникарта | единый конфиг JourneyMap (позиция, размер, цвета, вейпоинты) во всех сборках |
 
-Открой [**Releases**](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/v1.0) и скачай нужную сборку.
+### Миникарта
 
-### Шаг 2: Распакуй архив
+Конфиг взят из `.minecraft/journeymap/config/5.10` и разложен по версиям JourneyMap:
 
-**Windows:**
-- Щелкни правой кнопкой → "Распаковать здесь"
-- Или используй 7-Zip / WinRAR
+| Сборка | JourneyMap | Папка конфига |
+|---|---|---|
+| BossRush 1.20.1 | 5.10.3 | `config/journeymap/config/5.10` |
+| Industrial 1.18.2 | 5.9.8 | `config/journeymap/config/5.9` |
+| Industrial 1.20.1 | 5.10.3 | `config/journeymap/config/5.10` |
+| Vanilla+ 26.1.2 | 6.0.11 | `config/journeymap/config/6.0` |
 
-**macOS/Linux:**
-```bash
-unzip "BossRush_1.20.1_forge.zip"
-```
-
-### Шаг 3: Переместить в .minecraft
-
-Скопируй содержимое распакованной папки в папку .minecraft:
-
-**Windows:** `C:\Users\[Ваше имя]\AppData\Roaming\.minecraft`
-
-**macOS:** `~/Library/Application Support/minecraft`
-
-**Linux:** `~/.minecraft`
-
-### Шаг 4: Запустить
-
-1. Открой Minecraft Launcher
-2. Выбери нужный профиль сборки
-3. Нажми "Play"
+В Industrial 1.18.2 JourneyMap включён вместо Xaero's Minimap (Xaero перенесён в `mods/disabled-xaero`).
 
 ---
 
-## ⚙️ Требования
-
-### Минимальные
-
-| Параметр | Требование |
-|----------|-----------|
-| **ОС** | Windows 7+, macOS, Linux |
-| **Java** | Java 8+ |
-| **RAM** | 4 GB |
-| **Место на диске** | 5 GB |
-
-### Рекомендуемые
-
-| Параметр | Рекомендуется |
-|----------|--------------|
-| **Java** | Java 17+ (OpenJDK Temurin) |
-| **RAM** | 8-16 GB |
-| **GPU** | NVIDIA GTX 960+ или AMD RX 470+ |
-| **CPU** | Intel i5 или AMD Ryzen 5 |
-
----
-
-## 📊 Сравнение сборок
+## 📁 Структура
 
 ```
-┌────────────────────────────────────────────────────────┐
-│                        СРАВНЕНИЕ СБОРОК                          │
-├──────────────────┬──────────┬──────────┬──────────┬────┤
-│ Параметр         │ BossRush  │Indus1.18  │Indus1.20 │ Vanilla   │
-├──────────────────┼──────────┼──────────┼──────────┼────┤
-│ Размер           │ 982 MB    │ 224 MB   │ 157 MB    │  64 MB    │
-│ Loader           │ Forge     │ Forge    │ Fabric.   │  Fabric   │
-│ Сложность        │ Высокая   │ Средняя  │ Средняя   │  Низкая   │
-│ Производительн.  │ ⭐⭐⭐    │  ⭐⭐    │ ⭐⭐⭐⭐  │⭐⭐⭐⭐⭐│
-│ Для кого         │ Боёвики   │ Индустр.  │ Индустр.  │ Выжившие │
-└──────────────────┴──────────┴──────────┴──────────┴────┘
+Modpacks/
+├── BossRush 1.20.1 forge/
+│   ├── mods/          # 164 мода
+│   ├── config/        # конфиги + JourneyMap
+│   └── resourcepacks/
+├── Industrial 1.18.2/
+│   ├── mods/          # 87 модов
+│   └── config/        # JourneyMap
+├── Industrial 1.20.1 fabric/
+│   ├── mods/          # 129 модов
+│   ├── config/
+│   └── resourcepacks/
+├── Vanilla 26.1.2 fabric/
+│   ├── mods/          # 81 мод
+│   ├── config/
+│   └── resourcepacks/
+├── README.md
+├── .gitignore
+└── .gitattributes
 ```
 
 ---
 
-## 🆘 Помощь
+## ⚠️ Примечания
 
-### Java не установлена
-
-Скачай OpenJDK Temurin:
-https://adoptium.net/
-
-### Недостаточно RAM
-
-Увеличь выделяемую память в Launcher:
-- Launcher Settings → Java Settings → Maximum Memory
-- Выстави 8-16 GB
-
-### Моды не загружаются
-
-1. Убедись что версия Java совпадает (Java 17+ для 1.20.1)
-2. Переустанови Minecraft Launcher
-3. Удали папку .minecraft и распакуй заново
-
-### Низкий FPS
-
-Попробуй:
-- Снизь Render Distance в видео настройках (8-12)
-- Выключи Fancy Graphics
-- Снизь количество частиц (Minimum)
-- Выключи облака
+- **jar-файлы не коммитятся**: папки `mods/` исключены из git. Полный архив сборок — в бэкапе на `E:\Backup\Documents\Modpacks`.
+- **Отключённые моды** (`*.jar.disabled`) намеренно не обновлялись и не удалялись.
+- **JourneyMap на 1.20.1** оставлен на 5.10.3, чтобы конфиг миникарты совпадал с текущим один в один; на 26.1.2 обновлён до 6.0.11.
+- Часть модов (YUNG's для 1.18.2 Fabric, Better Village, Soaring Structures, ThonkUtil и др.) отсутствует на Modrinth — они оставлены как есть.
+- `Puzzles Access API` и `CrackersLib` не публикуются на Modrinth: Fuzs-моды (Better Tridents, Mutant Monsters) и Wither Storm могут требовать их отдельно.
 
 ---
 
-## 📁 Структура файлов
+## 🛠 Техническое
 
-```
-Сборка/
-├── mods/                  # Папка с модами
-├── config/                # Конфигурационные файлы модов
-├── saves/                 # Сохранённые миры
-├── resourcepacks/         # Текстурпаки (если есть)
-├── options.txt            # Видео/звук настройки
-└── launcher_profiles.json # Профили Launcher
-```
+- Источник версий: [Modrinth API v2](https://docs.modrinth.com/api/), проверка SHA-1 каждого скачанного файла.
+- Обновление выполнялось скриптами в `scratch/modpacks-update` (отчёты: `plan3.json`, `actions.json`, `apply-report.json`).
+- Перед изменениями сделан снимок `_backup_before_update_2026-12-05` (моды + конфиги).
 
 ---
 
-## 📝 История обновлений
-
-**Версия 1.0 (12/08/2026)**
-
-- ✅ BossRush 1.20.1 - Боевая сборка с новыми боссами
-- ✅ Industrial 1.18.2 - Техническая сборка для Forge
-- ✅ Industrial 1.20.1 - Оптимизированная версия для Fabric
-- ✅ Vanilla 26.1.2 - Минималистичная сборка
-
----
-
-## 📄 Лицензия
-
-Все моды используют свои лицензии. Используй сборки только для личного пользования.
-
----
-
-## 🔗 Ссылки
-
-- 🏠 [GitHub репозиторий](https://github.com/M1kLuXamAkLay/Modpacks)
-- 📥 [Releases (скачать)](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/v1.0)
-- 🎮 [Minecraft Official](https://minecraft.net)
-
----
-
-<div align="center">
-
-**Выбери свою сборку и начни приключение!** 🚀
-
-Последнее обновление: 12/08/2026 | Версия: 1.0
-
-</div>
+<p align="center">Собрано с ❤️ для Minecraft · 2026</p>

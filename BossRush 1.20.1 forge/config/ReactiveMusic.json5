@@ -1,0 +1,16 @@
+{
+	musicDelayLength2: "SONGPACK_DEFAULT",
+	musicSwitchSpeed2: "SONGPACK_DEFAULT",
+	debugModeEnabled: false,
+	loadedUserSongpack: "",
+	blacklistedDimensions: [],
+	savedHomePositions: {
+		saved: {
+			f_82479_: -242.51519512908473,
+			f_82480_: 207.5625,
+			f_82481_: 217.47622347428776
+		}
+	},
+	soundsMuteMusic: [],
+	hasForcedInitialVolume: true
+}

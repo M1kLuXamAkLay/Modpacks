@@ -1,0 +1,26 @@
+{
+    "vectorwing.farmersdelight.client.gui.CookingPotScreen": {
+        "playerSideOnly": true,
+        "buttonHints": {
+            "SORT": {
+                "horizontalOffset": -24,
+                "bottom": 21
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": -12,
+                "bottom": 10
+            },
+            "SORT_ROWS": {
+                "bottom": -1
+            },
+            "SHOW_EDITOR": {
+                "horizontalOffset": 314,
+                "top": -2
+            },
+            "SETTINGS": {
+                "horizontalOffset": 326,
+                "top": -17
+            }
+        }
+    }
+}

@@ -1,0 +1,5 @@
+translationMode = "NAME_ONLY"
+sourceLanguage = "auto"
+targetLanguage = "zh-CN"
+translationTool = "GoogleTranslation"
+openaiModel = ""
