@@ -127,6 +127,7 @@
 	"additionalTools": [],
 	"additionalMeleeWeapons": [],
 	"additionalRangedWeapons": [
+		"endostasis:apogee",
 		"terramity:onyx_storm",
 		"terramity:vulcan",
 		"terramity:unholy_lance",

@@ -1,0 +1,9 @@
+Minecraft 1.20.1 - Forge 47.4.22
+
+Recommended JVM arguments (tested in this setup, G1GC):
+-Xms2G -Xmx6G -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1
+
+Notes:
+- 6-8 GB heap is enough for ~160 mods; more heap increases GC pauses.
+- Do not mix -XX:+UseZGC with these flags.
+- Client-side graphics: render distance 24 / simulation 12, max FPS 144, VSync off.

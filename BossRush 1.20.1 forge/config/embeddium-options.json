@@ -1,9 +1,9 @@
 {
   "quality": {
-    "weather_quality": "DEFAULT",
-    "leaves_quality": "DEFAULT",
-    "enable_vignette": true,
-    "use_quad_normals_for_shading": true
+    "weather_quality": "FAST",
+    "leaves_quality": "FAST",
+    "enable_vignette": false,
+    "use_quad_normals_for_shading": false
   },
   "advanced": {
     "enable_memory_tracing": false,
@@ -20,12 +20,7 @@
     "use_block_face_culling": true,
     "use_compact_vertex_format": true,
     "use_translucent_face_sorting_v2": true,
-    "use_no_error_g_l_context": true,
-    "use_vertex_compression": true,
-    "always_defer_chunk_updates": false,
-    "batch_rendering": true,
-    "chunk_update_batching": true
-    
+    "use_no_error_g_l_context": true
   },
   "notifications": {
     "force_disable_donation_prompts": false,

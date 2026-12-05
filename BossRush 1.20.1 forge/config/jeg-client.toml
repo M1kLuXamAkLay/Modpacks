@@ -94,6 +94,8 @@ buttonAlignment = "RIGHT"
 		#The intensity of the custom bobbing animation while holding a gun
 		#Range: 0.0 ~ 2.0
 		bobbingIntensity = 1.0
+		#If true, medals will be enabled for vehicles.
+		medalsOnVehicles = false
 
 	#Properties relating to particles
 	[client.particle]

@@ -4,3 +4,4 @@ mods/
 *.7z
 _backup_before_update_*/
 scratch/
+shaderpacks/

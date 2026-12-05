@@ -1,0 +1,9 @@
+Minecraft 1.20.1 - Fabric 0.19.3
+
+Recommended JVM arguments (tested in this setup, G1GC):
+-Xmx8G -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
+
+Notes:
+- 6-8 GB heap is enough for ~160 mods; more heap increases GC pauses.
+- Do not mix -XX:+UseZGC with these flags.
+- Client-side graphics: render distance 24 / simulation 12, max FPS 144, VSync off.

@@ -22,7 +22,7 @@
 
 | Сборка | Minecraft | Загрузчик | Модов | Размер | Настроение |
 |---|---|---|---|---|---|
-| 🔥 **BossRush** | 1.20.1 | Forge | 165 | ~1.08 ГБ | Боссы, оружие, сложные сражения |
+| 🔥 **BossRush** | 1.20.1 | Forge | 166 | ~1.09 ГБ | Боссы, оружие, сложные сражения |
 | ⚙️ **Industrial** | 1.18.2 | Fabric | 87 | ~148 МБ | Create, автоматизация, техника |
 | 🏭 **Industrial** | 1.20.1 | Fabric | 129 | ~206 МБ | Create 6, заводы, логистика |
 | 🌿 **Vanilla+** | 26.1.2 | Fabric | 81 | ~83 МБ | Ваниль с удобствами и оптимизацией |
@@ -34,6 +34,7 @@
 
 - Улучшенный бой: Better Combat, Combat Roll, Projectile Damage, Ranged Weapon API
 - Боссы и подземелья: Cataclysm, DNL, YUNG's, Dungeons Arise, Moog's End Structures
+- Энд: **Endostasis** — арены, босс и руины исчезнувшей расы
 - Интерфейс: JourneyMap, JEI, WTHIT, Inventory HUD+, Shoulder Surfing
 - Оптимизация: Embeddium, Oculus, FerriteCore, ModernFix, EntityCulling, ImmediatelyFast, **Canary**, **BadOptimizations**, **Dynamic FPS**
 </details>
@@ -75,7 +76,7 @@
 
 ## ⬇️ Релизы
 
-Готовые архивы (`.rar`: mods + config + resourcepacks) — в разделе [Releases](https://github.com/M1kLuXamAkLay/Modpacks/releases):
+Готовые архивы (`.rar`: mods + config + resourcepacks, у BossRush ещё shaderpacks) — в разделе [Releases](https://github.com/M1kLuXamAkLay/Modpacks/releases):
 
 | Сборка | Тег релиза | Архив |
 |---|---|---|
@@ -87,10 +88,29 @@
 ## 🚀 Установка
 
 1. Создайте инстанс в Prism Launcher / MultiMC / ATLauncher с нужной версией Minecraft и загрузчиком из таблицы.
-2. Скопируйте папки `mods` и `config` из папки сборки в корень инстанса.
-3. Запустите игру. При первом старте JourneyMap подхватит готовый конфиг миникарты.
+2. Скопируйте папки `mods`, `config` и `resourcepacks` (у BossRush ещё `shaderpacks`) в корень инстанса.
+3. Пропишите JVM-аргументы из `launch-args.txt` в настройках инстанса.
+4. Запустите игру. При первом старте JourneyMap подхватит готовый конфиг миникарты.
 
 > Для 26.1.2 нужен Java 25 и Fabric Loader ≥ 0.17. Для 1.20.1 — Java 17. Для 1.18.2 — Java 17.
+
+---
+
+## ⚡ Стабильность и производительность
+
+Настройки сняты с рабочего инстанса `.minecraft`, в котором сборка стабильно запускается:
+
+| Компонент | Значение |
+|---|---|
+| JVM (Forge) | G1GC: `-Xms2G -Xmx6G -XX:MaxGCPauseMillis=200 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1` |
+| JVM (Fabric) | G1GC: `-Xmx8G -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M` |
+| Шейдеры | Oculus 1.8.0 + **Complementary Reimagined r5.8.1** (активен), fallback **r5.5.1** лежит рядом в `shaderpacks/` |
+| Embeddium | weather/leaves FAST, vignette off, advanced staging buffers, compact vertex format |
+| Графика | render distance 24, simulation 12, max FPS 144, VSync off, fullscreen |
+| Откат модов | ShoulderSurfing **4.22.12** и Projectile Damage **3.2.2** — версии, на которых клиент не падает (5.3.1/3.2.3 убраны) |
+| Новый контент | **Endostasis 0.1.0** — расширение Энда (арены, босс, руины), требует GeckoLib |
+
+Выбор шейдерпака хранится в `config/oculus.properties` (Forge) и `config/iris.properties` (Fabric). Если после обновления драйвера r5.8.1 начнёт капризничать — переключись на r5.5.1 в меню шейдеров.
 
 ---
 
@@ -105,6 +125,7 @@
 | Дубликаты | убраны двойные версии PuzzlesLib и e4mc |
 | Конфиги | удалены 39 осиротевших файлов/папок и 7 пустых каталогов, кэши WorldEdit и JEI |
 | Миникарта | единый конфиг JourneyMap (позиция, размер, цвета, вейпоинты) во всех сборках |
+| Стабильность | перенесены шейдерпак и настройки Oculus/Embeddium, JVM-аргументы, откат ShoulderSurfing/Projectile Damage, добавлен Endostasis |
 
 ### Миникарта
 
@@ -126,9 +147,11 @@
 ```
 Modpacks/
 ├── BossRush 1.20.1 forge/
-│   ├── mods/          # 164 мода
-│   ├── config/        # конфиги + JourneyMap
-│   └── resourcepacks/
+│   ├── mods/          # 166 модов
+│   ├── config/        # конфиги + JourneyMap + Oculus/Iris
+│   ├── resourcepacks/
+│   ├── shaderpacks/   # Complementary Reimagined r5.8.1 / r5.5.1
+│   └── launch-args.txt
 ├── Industrial 1.18.2/
 │   ├── mods/          # 87 модов
 │   └── config/        # JourneyMap
@@ -151,7 +174,7 @@ Modpacks/
 
 - **jar-файлы не коммитятся**: папки `mods/` исключены из git. Полный архив сборок — в бэкапе на `E:\Backup\Documents\Modpacks`.
 - **Отключённые моды** (`*.jar.disabled`) намеренно не обновлялись и не удалялись.
-- **JourneyMap на 1.20.1** оставлен на 5.10.3, чтобы конфиг миникарты совпадал с текущим один в один; на 26.1.2 обновлён до 6.0.11.
+- **JourneyMap** не обновлялся: 5.10.3 на 1.20.1, 5.8.5 на 1.18.2, 6.0.0-beta.70 на 26.1.2 — конфиги совпадают с версией мода.
 - Часть модов (YUNG's для 1.18.2 Fabric, Better Village, Soaring Structures, ThonkUtil и др.) отсутствует на Modrinth — они оставлены как есть.
 - `CrackersLib` поставлен (1.20.1-0.4.6, GitHub-релиз) — Wither Storm теперь получает зависимость.
 - `Puzzles Access API` есть только на CurseForge, а он блокирует автоматические загрузки: Fuzs-моды (Better Tridents, Mutant Monsters) могут не загрузиться, пока файл не положат в `mods` вручную.
