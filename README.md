@@ -22,7 +22,7 @@
 
 | Сборка | Minecraft | Загрузчик | Модов | Размер | Настроение |
 |---|---|---|---|---|---|
-| 🔥 **BossRush** | 1.20.1 | Forge | 164 | ~1.08 ГБ | Боссы, оружие, сложные сражения |
+| 🔥 **BossRush** | 1.20.1 | Forge | 165 | ~1.08 ГБ | Боссы, оружие, сложные сражения |
 | ⚙️ **Industrial** | 1.18.2 | Fabric | 87 | ~148 МБ | Create, автоматизация, техника |
 | 🏭 **Industrial** | 1.20.1 | Fabric | 129 | ~206 МБ | Create 6, заводы, логистика |
 | 🌿 **Vanilla+** | 26.1.2 | Fabric | 81 | ~83 МБ | Ваниль с удобствами и оптимизацией |
@@ -90,7 +90,7 @@
 | Обновление модов по хешам Modrinth | 197 файлов заменено на актуальные версии для своей MC/загрузчика |
 | Моды, которых не было в индексе | 10 обновлены по совпадению названий (Jade, libIPN, TerraBlender, Lionfish API и др.) |
 | Моды оптимизации | +15 клиентских модов: Krypton, BadOptimizations, MoreCulling, Canary, Dynamic FPS, ModernFix, FerriteCore, EntityCulling, ImmediatelyFast, Lithium |
-| Зависимости | +6 библиотек: MezzConfig, Moog's Structure Lib, Ranged Weapon API, Unfixed Seeds |
+| Зависимости | +6 библиотек: MezzConfig, Moog's Structure Lib, Ranged Weapon API, Unfixed Seeds; CrackersLib — с GitHub-релиза |
 | Дубликаты | убраны двойные версии PuzzlesLib и e4mc |
 | Конфиги | удалены 39 осиротевших файлов/папок и 7 пустых каталогов, кэши WorldEdit и JEI |
 | Миникарта | единый конфиг JourneyMap (позиция, размер, цвета, вейпоинты) во всех сборках |
@@ -102,11 +102,11 @@
 | Сборка | JourneyMap | Папка конфига |
 |---|---|---|
 | BossRush 1.20.1 | 5.10.3 | `config/journeymap/config/5.10` |
-| Industrial 1.18.2 | 5.9.8 | `config/journeymap/config/5.9` |
+| Industrial 1.18.2 | 5.8.5 | `config/journeymap/config/5.8` |
 | Industrial 1.20.1 | 5.10.3 | `config/journeymap/config/5.10` |
-| Vanilla+ 26.1.2 | 6.0.11 | `config/journeymap/config/6.0` |
+| Vanilla+ 26.1.2 | 6.0.0-beta.70 | `config/journeymap/config/6.0` |
 
-В Industrial 1.18.2 JourneyMap включён вместо Xaero's Minimap (Xaero перенесён в `mods/disabled-xaero`).
+Во всех сборках карта одна — JourneyMap. Xaero's Minimap/WorldMap удалены из Industrial 1.18.2, версии JourneyMap не менялись, чтобы конфиги совпадали с версией мода.
 
 ---
 
@@ -142,7 +142,8 @@ Modpacks/
 - **Отключённые моды** (`*.jar.disabled`) намеренно не обновлялись и не удалялись.
 - **JourneyMap на 1.20.1** оставлен на 5.10.3, чтобы конфиг миникарты совпадал с текущим один в один; на 26.1.2 обновлён до 6.0.11.
 - Часть модов (YUNG's для 1.18.2 Fabric, Better Village, Soaring Structures, ThonkUtil и др.) отсутствует на Modrinth — они оставлены как есть.
-- `Puzzles Access API` и `CrackersLib` не публикуются на Modrinth: Fuzs-моды (Better Tridents, Mutant Monsters) и Wither Storm могут требовать их отдельно.
+- `CrackersLib` поставлен (1.20.1-0.4.6, GitHub-релиз) — Wither Storm теперь получает зависимость.
+- `Puzzles Access API` есть только на CurseForge, а он блокирует автоматические загрузки: Fuzs-моды (Better Tridents, Mutant Monsters) могут не загрузиться, пока файл не положат в `mods` вручную.
 
 ---
 
