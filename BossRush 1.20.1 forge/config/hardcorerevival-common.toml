@@ -7,19 +7,19 @@ allowUnarmedMelee = false
 #If true, knocked out players are still able to fire bows.
 allowBows = false
 #The maximum food level to respawn with when a player was rescued, out of 20.
-rescueRespawnFoodLevel = 5
+rescueRespawnFoodLevel = 8
 #The distance at which a player can rescue another.
 rescueDistance = 5.0
 #The time in ticks in which a player can still be rescued from death. 20 ticks are one second. Set to 0 to disable the timer.
-ticksUntilDeath = 2400
+ticksUntilDeath = 1800
 #Effects applied to a player when rescued, in the format "effect|duration|amplifier"
-rescueRespawnEffects = ["minecraft:hunger|600|0", "minecraft:weakness|1200|0"]
+rescueRespawnEffects = ["minecraft:hunger|600|0", "minecraft:weakness|600|0"]
 #If true, knocked out players will glow, making them visible through blocks.
 glowOnKnockout = true
 #If true, knocked out players are still able to fire pistols from Mr Crayfish's Gun Mod.
 allowPistols = false
 #The amount of health to respawn with when a player was rescued, out of 20.
-rescueRespawnHealth = 1
+rescueRespawnHealth = 4
 #The source entity types that kill a player instantly, without a K.O. period.
 instantDeathEntityTypes = []
 #If true, Hardcore Revival will not be active when playing alone in multiplayer.

@@ -4,7 +4,7 @@
 	disable_auto_performance_system = false
 	#How many sculk mobs should be allowed to exist at one time? (Default 200)
 	#Range: 0 ~ 1000
-	max_unit_population = 200
+	max_unit_population = 120
 	#How many nodes can be active at once? (Default 1)
 	#Range: 0 ~ 1000
 	max_nodes_active = 1
@@ -53,7 +53,7 @@
 
 ["General Variables"]
 	#Set your difficulty for Sculk Horde. Auto means the difficulty will be whatever the game's difficulty is. OPTIONS = {AUTO, EASY, NORMAL, HARD} (Default AUTO)
-	difficulty_mode = "AUTO"
+	difficulty_mode = "NORMAL"
 	#Should all other entities attack the sculk horde by default? (Default true)
 	should_all_other_mobs_attack_the_sculk_horde = true
 	#Should all animals and villagers avoid the sculk horde by default? (Default true)
@@ -112,10 +112,10 @@
 ["Sculk Node Variables"]
 	#How many chunks should be loaded around a sculk node? (Default 15)
 	#Range: 0 ~ 15
-	sculk_node_chunkload_radius = 15
+	sculk_node_chunkload_radius = 9
 	#How many minutes should pass before another Sculk node can spawn? (Default 120)
 	#Range: > 0
-	sculk_node_spawn_cooldown_minutes = 120
+	sculk_node_spawn_cooldown_minutes = 180
 	#Can nodes relocate themselves to new areas? (Default true)
 	enable_node_relocation = true
 
@@ -145,7 +145,7 @@
 	sculk_raid_enderman_scouting_duration_minutes = 8
 	#How long should the global cooldown between raids be in minutes? (Default 300)
 	#Range: > 0
-	sculk_raid_global_cooldown_between_raids_minutes = 300
+	sculk_raid_global_cooldown_between_raids_minutes = 480
 	#How long should the no raid zone last at a location in minutes? This occurs when a raid succeeds or fails so that the same location is not raided for a while. (Default 480)
 	#Range: > 0
 	sculk_raid_no_raid_zone_duration_minutes = 480

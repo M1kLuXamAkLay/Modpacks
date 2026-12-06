@@ -39,7 +39,7 @@
 		"Chorusling Damage Multiplier" = 1.0
 		#Multiplies health of Chorusling
 		#Range: 0.0 ~ 1000.0
-		"Chorusling Health Multiplier" = 1.0
+		"Chorusling Health Multiplier" = 1.15
 
 	["Mob Settings"."Endersent Settings"]
 		#Multiplies damage dealt by Endersent
@@ -47,7 +47,7 @@
 		"Endersent Damage Multiplier" = 1.0
 		#Multiplies health of Endersent
 		#Range: 0.0 ~ 1000.0
-		"Endersent Health Multiplier" = 1.0
+		"Endersent Health Multiplier" = 1.15
 
 	["Mob Settings"."Spiky Worm Settings"]
 		#Multiplies damage dealt by Spiky Worm
@@ -55,7 +55,7 @@
 		"Spiky Worm Damage Multiplier" = 1.0
 		#Multiplies health of Spiky Worm
 		#Range: 0.0 ~ 1000.0
-		"Spiky Worm Health Multiplier" = 1.0
+		"Spiky Worm Health Multiplier" = 1.15
 
 	["Mob Settings"."Ambusher Settings"]
 		#Multiplies damage dealt by Ambusher
@@ -63,7 +63,7 @@
 		"Ambusher Damage Multiplier" = 1.0
 		#Multiplies health of Ambusher
 		#Range: 0.0 ~ 1000.0
-		"Ambusher Health Multiplier" = 1.0
+		"Ambusher Health Multiplier" = 1.15
 		#Enables/Disables Projectile Damage For Ambusher
 		"Allow Ambusher Projectile Immunity" = true
 
@@ -73,7 +73,7 @@
 		"Stratling Damage Multiplier" = 1.0
 		#Multiplies health of Stratling
 		#Range: 0.0 ~ 1000.0
-		"Stratling Health Multiplier" = 1.0
+		"Stratling Health Multiplier" = 1.15
 
 	["Mob Settings"."Ancient Guardian Settings"]
 		#Multiplies damage dealt by Ancient Guardian
@@ -81,7 +81,7 @@
 		"Ancient Guardian Damage Multiplier" = 1.0
 		#Multiplies health of Ancient Guardian
 		#Range: 0.0 ~ 1000.0
-		"Ancient Guardian Health Multiplier" = 1.0
+		"Ancient Guardian Health Multiplier" = 1.15
 		#Enables/Disables Stun Ability for Ancient Guardian. §cNOTE: Disabling This may make the bossfight less fun.
 		"Allow Ancient Guardian Stun Ability" = true
 		#Enables/Disables Projectile Damage for Ancient Guardian
@@ -93,7 +93,7 @@
 		"Haunted Knight Damage Multiplier" = 1.0
 		#Multiplies health of Haunted Knight
 		#Range: 0.0 ~ 1000.0
-		"Haunted Knight Health Multiplier" = 1.0
+		"Haunted Knight Health Multiplier" = 1.15
 		#Enables/Disables Projectile Immunity For Haunted Knight
 		"Allow Haunted Knight Projectile Immunity" = true
 
@@ -103,7 +103,7 @@
 		"Haunted Guard Damage Multiplier" = 1.0
 		#Multiplies health of Haunted Guard
 		#Range: 0.0 ~ 1000.0
-		"Haunted Guard Health Multiplier" = 1.0
+		"Haunted Guard Health Multiplier" = 1.15
 		#Enables/Disables Projectile Immunity For Haunted Guard
 		"Allow Haunted Guard Projectile Immunity" = true
 
@@ -113,7 +113,7 @@
 		"Posessed Paladin Damage Multiplier" = 1.0
 		#Multiplies health of Posessed Paladin.
 		#Range: 0.0 ~ 1000.0
-		"Posessed Paladin Health Multiplier" = 1.0
+		"Posessed Paladin Health Multiplier" = 1.15
 		#Enables/Disables Projectile Immunity for Posessed Paladin
 		"Allow Posessed Paladin Projectile Immunity" = true
 		#Damage Cap
@@ -128,7 +128,7 @@
 		"Overgrown Colosuss Damage Multiplier" = 1.0
 		#Multiplies health of Overgrown Colosuss
 		#Range: 0.0 ~ 1000.0
-		"Overgrown Colosuss Health Multiplier" = 1.0
+		"Overgrown Colosuss Health Multiplier" = 1.15
 		#Enables/Disables Stun Ability for Overgrown Colosuss. §cNOTE: Disabling This may make the bossfight less fun.
 		"Allow Overgrown Colosuss Stun Ability" = true
 		#Enables/Disables Projectile Immunity for Overgrown Colosuss
@@ -140,7 +140,7 @@
 		"Mossy Golem Damage Multiplier" = 1.0
 		#Multiplies health of Mossy Golem
 		#Range: 0.0 ~ 1000.0
-		"Mossy Golem Health Multiplier" = 1.0
+		"Mossy Golem Health Multiplier" = 1.15
 
 	["Mob Settings"."Cloud Golem Settings"]
 		#Multiplies damage dealt by Cloud Golem
@@ -148,7 +148,7 @@
 		"Cloud Golem Damage Multiplier" = 1.0
 		#Multiplies health of Cloud Golem
 		#Range: 0.0 ~ 1000.0
-		"Cloud Golem Health Multiplier" = 1.0
+		"Cloud Golem Health Multiplier" = 1.15
 		#Enables Projectile Damage for Cloud Golem
 		"Allow Cloud Golem Projectile Damage" = false
 		#Cloud Golem loses Consciousness after Laser Attack
@@ -174,7 +174,7 @@
 		"Frostbitten Golem Damage Multiplier" = 1.0
 		#Multiplies health of Frostbitten Golem
 		#Range: 0.0 ~ 1000.0
-		"Frostbitten Golem Health Multiplier" = 1.0
+		"Frostbitten Golem Health Multiplier" = 1.15
 		#Enables/Disables Projectile Immunity for Frostbitten Golem
 		"Allow Frostbitten Golem Projectile Immunity" = true
 
@@ -184,7 +184,7 @@
 		"Dune Sentinel Damage Multiplier" = 1.0
 		#Multiplies health of Dune Sentinel
 		#Range: 0.0 ~ 1000.0
-		"Dune Sentinel Health Multiplier" = 1.0
+		"Dune Sentinel Health Multiplier" = 1.15
 		#Enables/Disables Projectile Immunity for Dune Sentinel
 		"Allow Dune Sentinel Projectile Immunity" = true
 		#Multiplies damage dealt by Bomber
@@ -192,7 +192,7 @@
 		"Bomber Damage Multiplier" = 1.0
 		#Multiplies health of Bomber
 		#Range: 0.0 ~ 1000.0
-		"Bomber Health Multiplier" = 1.0
+		"Bomber Health Multiplier" = 1.15
 
 	["Mob Settings"."Skeletosaurus Settings"]
 		#Multiplies damage dealt by Skeletosaurus
@@ -200,7 +200,7 @@
 		"Skeletosaurus Damage Multiplier" = 1.0
 		#Multiplies health of Skeletosaurus
 		#Range: 0.0 ~ 1000.0
-		"Skeletosaurus Health Multiplier" = 1.0
+		"Skeletosaurus Health Multiplier" = 1.15
 
 	["Mob Settings"."Lava Eater Settings"]
 		#Multiplies damage dealt by Lava Eater
@@ -208,7 +208,7 @@
 		"Lava Eater Damage Multiplier" = 1.0
 		#Multiplies health of Lava Eater
 		#Range: 0.0 ~ 1000.0
-		"Lava Eater Health Multiplier" = 1.0
+		"Lava Eater Health Multiplier" = 1.15
 		#Disables/Enables Projectile Immunity for Lava Eater
 		"Allow Lava Eater Projectile Immunity" = true
 
@@ -218,7 +218,7 @@
 		"Warped Fungussus Damage Multiplier" = 1.0
 		#Multiplies health of Warped Fungussus
 		#Range: 0.0 ~ 1000.0
-		"Warped Fungussus Health Multiplier" = 1.0
+		"Warped Fungussus Health Multiplier" = 1.15
 
 	["Mob Settings"."Withered Abomination Settings"]
 		#Multiplies damage dealt by Withered Abomination
@@ -226,7 +226,7 @@
 		"Withered Abomination Damage Multiplier" = 1.0
 		#Multiplies health of Withered Abomination
 		#Range: 0.0 ~ 1000.0
-		"Withered Abomination Health Multiplier" = 1.0
+		"Withered Abomination Health Multiplier" = 1.15
 		#Enables/Disables Stun Ability for Withered Abomination
 		"Allow Withered Abomination Stun Ability" = false
 
@@ -236,7 +236,7 @@
 		"Shulker Mimic Damage Multiplier" = 1.0
 		#Multiplies health of Shulker Mimic
 		#Range: 0.0 ~ 1000.0
-		"Shulker Mimic Health Multiplier" = 1.0
+		"Shulker Mimic Health Multiplier" = 1.15
 		#Enables/Disables Projectile immunity for Shulker Mimic
 		"Allow Shulker Mimic Projectile Immunity" = true
 
@@ -246,13 +246,13 @@
 		"Knight Damage Multiplier" = 1.0
 		#Multiplies health of Knight
 		#Range: 0.0 ~ 100.0
-		"Knight Health Multiplier" = 1.0
+		"Knight Health Multiplier" = 1.15
 		#Multiplies damage dealt by Tamable Knight
 		#Range: 0.0 ~ 1000.0
 		"Tamable Knight Damage Multiplier" = 1.0
 		#Multiplies health of Tamable Knight
 		#Range: 0.0 ~ 1000.0
-		"Tamable Knight Health Multiplier" = 1.0
+		"Tamable Knight Health Multiplier" = 1.15
 
 	["Mob Settings"."Tamable Guard Settings"]
 		#Multiplies damage dealt by Guard
@@ -260,13 +260,13 @@
 		"Guard Damage Multiplier" = 1.0
 		#Multiplies health of Guard
 		#Range: 0.0 ~ 1000.0
-		"Guard Health Multiplier" = 1.0
+		"Guard Health Multiplier" = 1.15
 		#Multiplies damage dealt by Tamable Guard
 		#Range: 0.0 ~ 1000.0
 		"Tamable Guard Damage Multiplier" = 1.0
 		#Multiplies health of Tamable Guard
 		#Range: 0.0 ~ 1000.0
-		"Tamable Guard Health Multiplier" = 1.0
+		"Tamable Guard Health Multiplier" = 1.15
 
 	["Mob Settings"."Skeloraptor Settings"]
 		#Multiplies damage dealt by Skeloraptor
@@ -274,7 +274,7 @@
 		"Skeloraptor Damage Multiplier" = 1.0
 		#Multiplies health of Skeloraptor
 		#Range: 0.0 ~ 1000.0
-		"Skeloraptor Health Multiplier" = 1.0
+		"Skeloraptor Health Multiplier" = 1.15
 
 	["Mob Settings"."Hovering Hurricane Settings"]
 		#Multiplies damage dealt by Hovering Hurricane
@@ -282,7 +282,7 @@
 		"Hovering Hurricane Damage Multiplier" = 1.0
 		#Multiplies health of Hovering Hurricane
 		#Range: 0.0 ~ 1000.0
-		"Hovering Hurricane Health Multiplier" = 1.0
+		"Hovering Hurricane Health Multiplier" = 1.15
 
 	["Mob Settings"."Fractured Apostle Settings"]
 		#Multiplies damage dealt by Fractured Apostle
@@ -290,7 +290,7 @@
 		"Fractured Apostle Damage Multiplier" = 1.0
 		#Multiplies health of Fractured Apostle
 		#Range: 0.0 ~ 1000.0
-		"Fractured Apostle Health Multiplier" = 1.0
+		"Fractured Apostle Health Multiplier" = 1.15
 
 	["Mob Settings"."Fractured Settings"]
 		#Multiplies damage dealt by Fractured
@@ -298,7 +298,7 @@
 		"Fractured Damage Multiplier" = 1.0
 		#Multiplies health of Fractured
 		#Range: 0.0 ~ 1000.0
-		"Fractured Health Multiplier" = 1.0
+		"Fractured Health Multiplier" = 1.15
 
 	["Mob Settings"."Beheaded Knight Settings"]
 		#Multiplies damage dealt by Beheaded Knight
@@ -306,7 +306,7 @@
 		"Beheaded Knight Damage Multiplier" = 1.0
 		#Multiplies health of Beheaded Knight
 		#Range: 0.0 ~ 1000.0
-		"Beheaded Knight Health Multiplier" = 1.0
+		"Beheaded Knight Health Multiplier" = 1.15
 
 	["Mob Settings"."Resurrected Knight Settings"]
 		#Multiplies damage dealt by Resurrected Knight
@@ -314,7 +314,7 @@
 		"Resurrected Knight Damage Multiplier" = 1.0
 		#Multiplies health of Resurrected Knight
 		#Range: 0.0 ~ 1000.0
-		"Resurrected Knight Health Multiplier" = 1.0
+		"Resurrected Knight Health Multiplier" = 1.15
 
 	["Mob Settings"."Flameborn Guard Settings"]
 		#Multiplies damage dealt by Flameborn Guard
@@ -322,7 +322,7 @@
 		"The Flameborn Guard Damage Multiplier" = 1.0
 		#Multiplies health of Flameborn Guard
 		#Range: 0.0 ~ 1000.0
-		"Flameborn Guard Health Multiplier" = 1.0
+		"Flameborn Guard Health Multiplier" = 1.15
 
 	["Mob Settings"."Flameborn Warrior Settings"]
 		#Multiplies damage dealt by Flameborn Warrior
@@ -330,7 +330,7 @@
 		"The Flameborn Guard Damage Multiplier" = 1.0
 		#Multiplies damage of Flameborn Warrior
 		#Range: 0.0 ~ 1000.0
-		"Flameborn Guard Health Multiplier" = 1.0
+		"Flameborn Guard Health Multiplier" = 1.15
 
 	["Mob Settings"."Annihilation Pursuer Settings"]
 		#Multiplies damage dealt by Annihilation Pursuer
@@ -338,7 +338,7 @@
 		"Annihilation Pursuer Damage Multiplier" = 1.0
 		#Multiplies health of Annihilation Pursuer
 		#Range: 0.0 ~ 1000.0
-		"Annihilation Pursuer Health Multiplier" = 1.0
+		"Annihilation Pursuer Health Multiplier" = 1.15
 
 	["Mob Settings"."The Obliterator Settings"]
 		#Multiplies damage dealt by The Obliterator
@@ -346,7 +346,7 @@
 		"The Obliterator Damage Multiplier" = 1.0
 		#Multiplies Health of The Obliterator
 		#Range: 0.0 ~ 1000.0
-		"The Obliterator Health Multiplier" = 1.0
+		"The Obliterator Health Multiplier" = 1.15
 		#The bigger it is the stronger the Damage Adaptation is
 		#Range: 0 ~ 1000
 		"The Obliterator Damage Adaptation Multiplier" = 1
@@ -378,7 +378,7 @@
 		"Flame Drifter Damage Multiplier" = 1.0
 		#Multiplies Health of Flame Drifter
 		#Range: 0.0 ~ 1000.0
-		"Flame Drifter Health Multiplier" = 1.0
+		"Flame Drifter Health Multiplier" = 1.15
 
 	["Mob Settings"."Wandering Eye Settings"]
 		#Multiplies damage dealt by Wandering Eye
@@ -386,7 +386,7 @@
 		"Wandering Eye Damage Multiplier" = 1.0
 		#Multiplies Health of Wandering Eye
 		#Range: 0.0 ~ 1000.0
-		"Wandering Eye Health Multiplier" = 1.0
+		"Wandering Eye Health Multiplier" = 1.15
 
 ["Item Settings"]
 

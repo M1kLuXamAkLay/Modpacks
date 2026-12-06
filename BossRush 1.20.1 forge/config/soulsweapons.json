@@ -215,7 +215,7 @@
   "can_withered_demon_spawn": true,
   "can_moderatly_sized_chungus_spawn": true,
   "can_evil_forlorn_spawn": true,
-  "can_bosses_break_blocks": true,
+  "can_bosses_break_blocks": false,
   "chaos_armor_armor_points": [
     4,
     7,
