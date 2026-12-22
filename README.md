@@ -13,10 +13,10 @@
 
 | Сборка | Minecraft | Загрузчик | Модов | Размер | Для чего |
 |---|---|---|---|---|---|
-| 🔥 **BossRush** | 1.20.1 | Forge | 165 | ~1.09 ГБ | Боссы, оружие, сложные сражения |
-| ⚙️ **Industrial** | 1.18.2 | Fabric | 87 | ~148 МБ | Create, автоматизация, техника |
-| 🏭 **Industrial** | 1.20.1 | Fabric | 129 | ~206 МБ | Create 6, заводы, логистика |
-| 🌿 **Vanilla+** | 26.1.2 | Fabric | 81 | ~83 МБ | Ваниль с удобствами и оптимизацией |
+| 🔥 **BossRush** | 1.20.1 | Forge | 166 | ~1.09 ГБ | Боссы, оружие, сложные сражения |
+| ⚙️ **Industrial** | 1.18.2 | Fabric | 87 | ~149 МБ | Create, автоматизация, техника |
+| 🏭 **Industrial** | 1.20.1 | Fabric | 129 | ~202 МБ | Create 6, заводы, логистика |
+| 🌿 **Vanilla+** | 26.1.2 | Fabric | 81 | ~84 МБ | Ваниль с удобствами и оптимизацией |
 
 <details>
 <summary><b>🔥 BossRush 1.20.1 (Forge)</b> — развернуть</summary>
@@ -26,6 +26,7 @@
 - Боссы и подземелья: Cataclysm, DNL, YUNG's, Dungeons Arise, Moog's End Structures
 - Бой: Better Combat, Combat Roll, Projectile Damage, Ranged Weapon API
 - Интерфейс: JourneyMap, JEI, WTHIT, Inventory HUD+, Shoulder Surfing
+- Атмосфера: Animated Loading Screen (длинная анимация загрузки)
 - Оптимизация: Embeddium, Oculus, FerriteCore, ModernFix, EntityCulling, ImmediatelyFast, Canary, BadOptimizations, Dynamic FPS
 </details>
 
@@ -70,10 +71,10 @@
 
 | Сборка | Тег релиза | Архив |
 |---|---|---|
-| 🔥 BossRush 1.20.1 | bossrush-1.20.1-2026.12.05 | [BossRush-1.20.1-forge.rar](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/bossrush-1.20.1-2026.12.05) |
-| ⚙️ Industrial 1.18.2 | industrial-1.18.2-2026.12.05 | [Industrial-1.18.2-fabric.rar](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/industrial-1.18.2-2026.12.05) |
-| 🏭 Industrial 1.20.1 | industrial-1.20.1-2026.12.05 | [Industrial-1.20.1-fabric.rar](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/industrial-1.20.1-2026.12.05) |
-| 🌿 Vanilla+ 26.1.2 | vanilla-26.1.2-2026.12.05 | [Vanilla-26.1.2-fabric.rar](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/vanilla-26.1.2-2026.12.05) |
+| 🔥 BossRush 1.20.1 | bossrush-1.20.1-2026.12.22 | [BossRush-1.20.1-forge.rar](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/bossrush-1.20.1-2026.12.22) |
+| ⚙️ Industrial 1.18.2 | industrial-1.18.2-2026.12.22 | [Industrial-1.18.2-fabric.rar](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/industrial-1.18.2-2026.12.22) |
+| 🏭 Industrial 1.20.1 | industrial-1.20.1-2026.12.22 | [Industrial-1.20.1-fabric.rar](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/industrial-1.20.1-2026.12.22) |
+| 🌿 Vanilla+ 26.1.2 | vanilla-26.1.2-2026.12.22 | [Vanilla-26.1.2-fabric.rar](https://github.com/M1kLuXamAkLay/Modpacks/releases/tag/vanilla-26.1.2-2026.12.22) |
 
 ---
 
@@ -97,7 +98,7 @@
 | Шейдеры | Oculus 1.8.0 + Complementary Reimagined r5.8.1 (активен), r5.5.1 — запасной вариант |
 | Embeddium | weather/leaves FAST, vignette off, advanced staging buffers, compact vertex format |
 | Графика | render distance 24, simulation 12, 144 FPS, VSync off, fullscreen |
-| Проверенные версии | ShoulderSurfing 4.22.12, Projectile Damage 3.2.2 — стабильная связка без падений |
+| Проверенные версии | ShoulderSurfing 4.22.12, Projectile Damage 3.2.2 — стабильная связка без падений (намеренно не обновлялись) |
 
 Выбор шейдерпака хранится в **config/oculus.properties** (Forge) и **config/iris.properties** (Fabric).
 
@@ -164,6 +165,7 @@ Modpacks/
 - Сами jar-файлы в репозиторий не входят — готовые сборки скачиваются из релизов.
 - Отключённые моды (*.jar.disabled) оставлены намеренно и не обновляются.
 - JourneyMap намеренно не обновляется, чтобы конфиг совпадал с версией мода.
+- ShoulderSurfing и Projectile Damage оставлены на проверенных версиях: их более новые сборки ранее вызывали падения.
 - Часть модов отсутствует на Modrinth и оставлена как есть (YUNG's для 1.18.2 Fabric, Better Village, Soaring Structures, ThonkUtil и др.).
 - Для Fuzs-модов (Better Tridents, Mutant Monsters) может понадобиться CurseForge-библиотека Puzzles Access API.
 
