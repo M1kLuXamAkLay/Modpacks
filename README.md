@@ -13,7 +13,7 @@
 
 | Сборка | Minecraft | Загрузчик | Модов | Размер | Для чего |
 |---|---|---|---|---|---|
-| 🔥 **BossRush** | 1.20.1 | Forge | 166 | ~1.09 ГБ | Боссы, оружие, сложные сражения |
+| 🔥 **BossRush** | 1.20.1 | Forge | 167 | ~1.09 ГБ | Боссы, оружие, сложные сражения |
 | ⚙️ **Industrial** | 1.18.2 | Fabric | 87 | ~149 МБ | Create, автоматизация, техника |
 | 🏭 **Industrial** | 1.20.1 | Fabric | 129 | ~202 МБ | Create 6, заводы, логистика |
 | 🌿 **Vanilla+** | 26.1.2 | Fabric | 81 | ~84 МБ | Ваниль с удобствами и оптимизацией |
@@ -26,7 +26,7 @@
 - Боссы и подземелья: Cataclysm, DNL, YUNG's, Dungeons Arise, Moog's End Structures
 - Бой: Better Combat, Combat Roll, Projectile Damage, Ranged Weapon API
 - Интерфейс: JourneyMap, JEI, WTHIT, Inventory HUD+, Shoulder Surfing
-- Атмосфера: Animated Loading Screen (длинная анимация загрузки)
+- Атмосфера: Animated Loading Screen; фон главного меню Rainy Swamp (ресурспак Soothing Scenes Backgrounds), Splashy отключает splash-текст
 - Оптимизация: Embeddium, Oculus, FerriteCore, ModernFix, EntityCulling, ImmediatelyFast, Canary, BadOptimizations, Dynamic FPS
 </details>
 
