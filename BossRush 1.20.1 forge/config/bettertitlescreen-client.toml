@@ -1,0 +1,5 @@
+[versions]
+	showMcVersion = false
+	showMcpVersion = false
+	showForgeVersion = false
+	showModsLoaded = false

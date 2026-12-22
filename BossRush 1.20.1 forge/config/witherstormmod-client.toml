@@ -15,7 +15,7 @@
 	patronCosmetic = true
 	#Toggles the custom main menu panorama added by the mod.
 	#Default: true
-	customPanorama = false
+	customPanorama = true
 
 	#Compatibility
 	[client.compatibility]
