@@ -13,7 +13,7 @@
 
 | Сборка | Minecraft | Загрузчик | Модов | Размер | Для чего |
 |---|---|---|---|---|---|
-| 🔥 **BossRush** | 1.20.1 | Forge | 168 | ~1.12 ГБ | Боссы, оружие, сложные сражения |
+| 🔥 **BossRush** | 1.20.1 | Forge | 166 | ~1.09 ГБ | Боссы, оружие, сложные сражения |
 | ⚙️ **Industrial** | 1.18.2 | Fabric | 87 | ~149 МБ | Create, автоматизация, техника |
 | 🏭 **Industrial** | 1.20.1 | Fabric | 129 | ~202 МБ | Create 6, заводы, логистика |
 | 🌿 **Vanilla+** | 26.1.2 | Fabric | 81 | ~84 МБ | Ваниль с удобствами и оптимизацией |
@@ -26,7 +26,7 @@
 - Боссы и подземелья: Cataclysm, DNL, YUNG's, Dungeons Arise, Moog's End Structures
 - Бой: Better Combat, Combat Roll, Projectile Damage, Ranged Weapon API
 - Интерфейс: JourneyMap, JEI, WTHIT, Inventory HUD+, Shoulder Surfing
-- Атмосфера: тема «Great Adventure» — FancyMenu + Drippy Loading Screen: рассветный горный пейзаж с палаткой и лагерем, заголовок «Great Adventure», своя музыка в духе C418
+- Атмосфера: Animated Loading Screen (длинная анимация загрузки)
 - Оптимизация: Embeddium, Oculus, FerriteCore, ModernFix, EntityCulling, ImmediatelyFast, Canary, BadOptimizations, Dynamic FPS
 </details>
 
@@ -96,7 +96,6 @@
 | JVM (Forge) | G1GC: -Xms2G -Xmx6G -XX:MaxGCPauseMillis=200 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 |
 | JVM (Fabric) | G1GC: -Xmx8G -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M |
 | Шейдеры | Oculus 1.8.0 + Complementary Reimagined r5.8.1 (активен), r5.5.1 — запасной вариант |
-| Меню и загрузка | FancyMenu 3.11.2 + Drippy Loading Screen 3.2.1, тема «Great Adventure» |
 | Embeddium | weather/leaves FAST, vignette off, advanced staging buffers, compact vertex format |
 | Графика | render distance 24, simulation 12, 144 FPS, VSync off, fullscreen |
 | Проверенные версии | ShoulderSurfing 4.22.12, Projectile Damage 3.2.2 — стабильная связка без падений (намеренно не обновлялись) |
