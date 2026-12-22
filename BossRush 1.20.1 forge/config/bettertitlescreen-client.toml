@@ -3,3 +3,6 @@
 	showMcpVersion = false
 	showForgeVersion = false
 	showModsLoaded = false
+
+["custom text"]
+	text = []
